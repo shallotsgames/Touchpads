@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Touch pads test
+    </title>
+    <style>
+        body {
+            font-size: 48px;
+            background-color: #ffcccc;
+            /* Sets the body background to red */
+            margin: 0;
+            /* Removes default body margin for full coverage */
+            height: 100vh;
+            /* Ensures the body takes full viewport height */
+            width: 100vw;
+            /* Ensures the body takes full viewport width */
+            position: relative;
+            /* Needed for positioning child elements relative to the body */
+        }
+
+        .padA {
+            background-color: blue;
+            /* Sets the div background to blue */
+            width: 150px;
+            /* Sets the width of the div */
+            height: 150px;
+            /* Sets the height of the div */
+            position: absolute;
+            /* Allows positioning relative to the nearest positioned ancestor (body in this case) */
+            bottom: 50px;
+            /* Positions the div 50px from the top of the body */
+            left: 50px;
+            /* Positions the div 50px from the left of the body */
+            z-index: 1;
+            /* Ensures the div appears above other elements if they also have a z-index */
+        }
+
+        .padB {
+            background-color: blue;
+            /* Sets the div background to blue */
+            width: 150px;
+            /* Sets the width of the div */
+            height: 150px;
+            /* Sets the height of the div */
+            position: absolute;
+            /* Allows positioning relative to the nearest positioned ancestor (body in this case) */
+            bottom: 50px;
+            /* Positions the div 50px from the top of the body */
+            right: 50px;
+            /* Positions the div 50px from the left of the body */
+            z-index: 1;
+            /* Ensures the div appears above other elements if they also have a z-index */
+        }
+    </style>
+</head>
+
+<body>
+    <script type="module" src="./main.js"></script> 
+</body>
+
+</html>
