@@ -5,7 +5,7 @@ const trackpads = new Trackpads('left-pad', 'right-pad', './path/to/image.png', 
 */
 
 class Trackpads {
-    constructor(padAStyleName, padBStyleName, imagePath, imageStyleName) {
+    constructor(padAStyleName, padBStyleName, imagePath, imageStyleName, imageAltText) {
 
         // Create pad elements
         this.padA = document.createElement("div");
@@ -23,12 +23,18 @@ class Trackpads {
             if (imageStyleName) {
                 imageA.classList.add(imageStyleName);
             }
+            if (imageAltText) {
+                imageA.alt = imageAltText;
+            }
             this.padA.appendChild(imageA);
 
             const imageB = document.createElement("img");
             imageB.src = imagePath;
             if (imageStyleName) {
                 imageB.classList.add(imageStyleName);
+            }
+            if (imageAltText) {
+                imageB.alt = imageAltText;
             }
             this.padB.appendChild(imageB);
         }
